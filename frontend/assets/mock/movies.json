@@ -1,0 +1,97 @@
+{
+  "popular": [
+    {
+      "id": 550,
+      "title": "Fight Club",
+      "poster_path": "/pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK.jpg",
+      "backdrop_path": "/hZkgoQYus5vegHoetLkCJzb17zJ.jpg",
+      "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy.",
+      "release_date": "1999-10-15",
+      "vote_average": 8.4,
+      "vote_count": 26280,
+      "popularity": 61.416,
+      "genre_ids": [18]
+    },
+    {
+      "id": 680,
+      "title": "Pulp Fiction",
+      "poster_path": "/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg",
+      "backdrop_path": "/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "overview": "A burger-loving hit man, his philosophical partner, a drug-addled gangster's moll and a washed-up boxer converge in this sprawling, comedic crime caper.",
+      "release_date": "1994-09-10",
+      "vote_average": 8.5,
+      "vote_count": 25738,
+      "popularity": 58.322,
+      "genre_ids": [53, 80]
+    },
+    {
+      "id": 27205,
+      "title": "Inception",
+      "poster_path": "/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg",
+      "backdrop_path": "/s3TBrRGB1iav7gFOCNx3H31MoES.jpg",
+      "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life.",
+      "release_date": "2010-07-16",
+      "vote_average": 8.4,
+      "vote_count": 32045,
+      "popularity": 77.583,
+      "genre_ids": [28, 878, 53]
+    },
+    {
+      "id": 278,
+      "title": "The Shawshank Redemption",
+      "poster_path": "/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg",
+      "backdrop_path": "/kXfqcdQKsToO0OUXHcrrNCHDBzO.jpg",
+      "overview": "Framed in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison.",
+      "release_date": "1994-09-23",
+      "vote_average": 8.7,
+      "vote_count": 23567,
+      "popularity": 94.267,
+      "genre_ids": [18, 80]
+    },
+    {
+      "id": 238,
+      "title": "The Godfather",
+      "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "backdrop_path": "/tmU7GeKVybMWFButWEGl2M4GeiP.jpg",
+      "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family.",
+      "release_date": "1972-03-14",
+      "vote_average": 8.7,
+      "vote_count": 17234,
+      "popularity": 99.812,
+      "genre_ids": [18, 80]
+    },
+    {
+      "id": 424,
+      "title": "Schindler's List",
+      "poster_path": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+      "backdrop_path": "/loRmRzQXZeqG78TqZuyvSlEQfZb.jpg",
+      "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives during the Holocaust.",
+      "release_date": "1993-12-15",
+      "vote_average": 8.6,
+      "vote_count": 14234,
+      "popularity": 52.431,
+      "genre_ids": [18, 36, 10752]
+    }
+  ],
+  "genres": [
+    { "id": 28, "name": "Action" },
+    { "id": 12, "name": "Adventure" },
+    { "id": 16, "name": "Animation" },
+    { "id": 35, "name": "Comedy" },
+    { "id": 80, "name": "Crime" },
+    { "id": 99, "name": "Documentary" },
+    { "id": 18, "name": "Drama" },
+    { "id": 10751, "name": "Family" },
+    { "id": 14, "name": "Fantasy" },
+    { "id": 36, "name": "History" },
+    { "id": 27, "name": "Horror" },
+    { "id": 10402, "name": "Music" },
+    { "id": 9648, "name": "Mystery" },
+    { "id": 10749, "name": "Romance" },
+    { "id": 878, "name": "Science Fiction" },
+    { "id": 10770, "name": "TV Movie" },
+    { "id": 53, "name": "Thriller" },
+    { "id": 10752, "name": "War" },
+    { "id": 37, "name": "Western" }
+  ]
+}
